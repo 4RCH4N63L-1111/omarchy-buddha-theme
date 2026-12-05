@@ -6,7 +6,7 @@ and bronze-gold accents, all taken from the included wallpaper.
 ## Install
 
 ```bash
-omarchy theme install <this-repo-url>
+omarchy theme install https://github.com/4RCH4N63L-1111/omarchy-buddha-theme
 ```
 
 ## Palette
