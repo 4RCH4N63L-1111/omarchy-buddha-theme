@@ -3,6 +3,8 @@
 A dark [Omarchy](https://omarchy.org) theme: deep jade-black backgrounds, soft sage text,
 and bronze-gold accents, all taken from the included wallpaper.
 
+<p align="center"><img src="preview.png" alt="Buddha theme preview" width="720"></p>
+
 ## Install
 
 ```bash
